@@ -1,6 +1,6 @@
 import SingletonExample from './patterns/singleton/SingletonExample1';
-
-
+import PayButtonForFactoryExample from './patterns/factory/FactoryExample'
+import PayButtonBuilderExample from './patterns/builder/BuilderExample'
 export default function Home() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
@@ -13,6 +13,8 @@ export default function Home() {
               Singleton pattern
             </span>
             <SingletonExample />
+            <PayButtonForFactoryExample />
+            <PayButtonBuilderExample />
           </div>
         </div>
       </main>
